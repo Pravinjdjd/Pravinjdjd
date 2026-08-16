@@ -21,6 +21,26 @@
 
 ---
 
+# 🌐 My Portfolio
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=700&lines=Explore+My+Portfolio+%F0%9F%9A%80;Projects+%7C+Skills+%7C+Developer+Journey;Let's+Build+Something+Amazing"/>
+
+<br><br>
+
+<a href="https://pravinjdjd.github.io/Pravinkumar_Portfolio/">
+
+<img src="https://img.shields.io/badge/%F0%9F%9A%80%20EXPLORE%20MY%20PORTFOLIO-06B6D4?style=for-the-badge"/>
+
+</a>
+
+<br><br>
+
+**My personal portfolio showcasing my projects, skills and development journey.**
+
+</div>
+
 # 👨‍💻 About Me
 
 <table>
