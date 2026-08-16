@@ -1,146 +1,223 @@
-
-# 🧑‍💻 Developer Profile
+<!-- ========================================================= -->
+<!--                    PRAVINKUMAR S                          -->
+<!--              GITHUB PROFILE README                        -->
+<!-- ========================================================= -->
 
 <div align="center">
 
-<table>
-<tr>
+<!-- AI STYLE ANIMATED HERO -->
 
-<td width="50%" valign="top">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,35:0f172a,70:164e63,100:06b6d4&text=PRAVINKUMAR%20S&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=JAVA%20FULL-STACK%20DEVELOPER%20%7C%20SOFTWARE%20DEVELOPER&descAlignY=60&descSize=18&animation=twinkling"/>
 
-### ☕ Backend Engineer
+<br>
 
-<img src="https://skillicons.dev/icons?i=java,spring" />
-
-<br><br>
-
-**Java**
-
-- OOP
-- Collections
-- Exception Handling
-- JDBC
-- JSP
-- Servlets
-- REST APIs
-- CRUD Operations
-
-</td>
-
-<td width="50%" valign="top">
-
-### ⚛️ Frontend Developer
-
-<img src="https://skillicons.dev/icons?i=react,js,html,css" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2200&pause=700&color=00F7FF&center=true&vCenter=true&width=900&lines=Initializing+Pravinkumar.exe...;Java+%7C+Spring+Boot+%7C+React.js;Building+Real-World+Full-Stack+Applications;Designing+RESTful+APIs+%26+Database+Systems;Learning+Docker+%26+Cloud+Deployment;Exploring+AI-Powered+Development;Code.+Build.+Learn.+Repeat.+%F0%9F%9A%80"/>
 
 <br><br>
 
-**Modern Web Development**
-
-- React.js
-- JavaScript
-- HTML5
-- CSS3
-- Responsive UI
-- API Integration
-- Component Based UI
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### 🗄️ Database Developer
-
-<img src="https://skillicons.dev/icons?i=mysql" />
-
-<br><br>
-
-**Database & Data**
-
-- MySQL
-- SQL
-- Database Design
-- Joins
-- Relationships
-- CRUD Queries
-- JDBC Connectivity
-- Transactions
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🛠️ Developer Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,eclipse,idea,vscode" />
-
-<br><br>
-
-**Tools I Use**
-
-- Git & GitHub
-- Docker
-- Postman
-- Eclipse
-- IntelliJ IDEA
-- VS Code
-
-</td>
-
-</tr>
-
-</table>
+<img src="https://komarev.com/ghpvc/?username=Pravinjdjd&label=PROFILE%20VIEWS&color=00f7ff&style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 🚀 My Current Focus
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2200&pause=700&color=00F7FF&center=true&vCenter=true&width=800&lines=Building+Real-World+Full-Stack+Applications;Improving+Spring+Boot+Backend+Skills;Creating+Modern+React+Interfaces;Designing+Scalable+MySQL+Databases;Learning+Docker+%26+Cloud+Deployment;Exploring+AI+Powered+Development"/>
-
-<br><br>
+# 👨‍💻 About Me
 
 <table>
 <tr>
+<td width="58%" valign="top">
 
-<td align="center">
+## Hi, I'm Pravinkumar S 👋
 
-### 🎯 Backend
+I'm a **Java Full-Stack Developer** passionate about creating modern, scalable and user-friendly web applications.
 
-Java
-Spring Boot
-REST API
+I enjoy turning ideas into working applications using **Java, Spring Boot, React.js and MySQL**.
 
-</td>
+### 🔭 Currently
 
-<td align="center">
+- 🚀 Building full-stack web applications
+- ☕ Improving advanced Java & Spring Boot
+- ⚛️ Developing modern React interfaces
+- 🗄️ Designing relational databases
+- 🐳 Learning Docker & deployment
+- 🤖 Exploring AI-assisted development workflows
+- 💡 Improving problem-solving through coding
 
-### 🎨 Frontend
+### 🎯 Goal
 
-React.js
-JavaScript 
-HTML / CSS
-
-</td>
-
-<td align="center">
-
-### ☁️ Deployment
-
-Git
-Docker
-Cloud
+> Build reliable software that solves real-world problems.
 
 </td>
 
+<td width="42%" align="center">
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Java-Developer-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Full--Stack-Developer-00C7B7?style=for-the-badge"/>
+
+</td>
 </tr>
 </table>
 
+---
+
+# 🧠 Developer Identity
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=800&lines=Backend+%3A+Java+%2B+Spring+Boot;Frontend+%3A+React.js+%2B+JavaScript;Database+%3A+MySQL;API+%3A+REST;Tools+%3A+Git+%2B+GitHub+%2B+Postman;Deployment+%3A+Docker+%2B+Cloud"/>
+
 </div>
+
+---
+
+# 🛠️ Skills & Technologies
+
+<div align="center">
+
+## ☕ Programming Languages
+
+<img src="https://skillicons.dev/icons?i=java,javascript,html,css" />
+
+<br><br>
+
+## 🌱 Backend Development
+
+<img src="https://skillicons.dev/icons?i=spring" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/JSP-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Servlets-ED8B00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/JDBC-4479A1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/REST%20API-009688?style=for-the-badge"/>
+
+<br><br>
+
+## ⚛️ Frontend Development
+
+<img src="https://skillicons.dev/icons?i=react,js,html,css" />
+
+<br><br>
+
+## 🗄️ Database
+
+<img src="https://skillicons.dev/icons?i=mysql" />
+
+<br><br>
+
+## 🧰 Tools & DevOps
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,eclipse,idea,vscode" />
+
+</div>
+
+---
+
+# 🚀 Featured Projects
+
+## 🍔 Food Delivery Full-Stack Application
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/JAVA-Backend-ED8B00?style=for-the-badge&logo=openjdk"/>
+<img src="https://img.shields.io/badge/JSP%20%7C%20SERVLETS-Web-1572B6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MYSQL-Database-4479A1?style=for-the-badge&logo=mysql"/>
+<img src="https://img.shields.io/badge/RENDER-Live-46E3B7?style=for-the-badge"/>
+
+</div>
+
+### 🍴 Full-stack food ordering platform
+
+A complete web application for browsing restaurants, viewing menus,
+managing carts and placing food orders.
+
+### ✨ Features
+
+- 👤 User Registration & Login
+- 🔐 Authentication
+- 🍴 Restaurant Listing
+- 🔎 Restaurant Search
+- 🖼️ Restaurant Images
+- 📋 Menu Management
+- 🛒 Shopping Cart
+- 💳 Checkout
+- 📦 Order Management
+- 👤 User Profile
+- 🗄️ MySQL Database
+
+### 🛠️ Stack
+
+`Java` `JSP` `Servlets` `JDBC` `HTML` `CSS` `JavaScript` `MySQL`
+
+### 🌐 Live Application
+
+<div align="center">
+
+<a href="https://food-delivery-fullstack-l3rz.onrender.com/">
+
+<img src="https://img.shields.io/badge/🚀%20VIEW%20LIVE%20PROJECT-00F7FF?style=for-the-badge&logoColor=black"/>
+
+</a>
+
+</div>
+
+---
+
+## 🎓 Student Quiz Management System
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/REACT.js-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/SPRING%20BOOT-Backend-6DB33F?style=for-the-badge&logo=springboot"/>
+<img src="https://img.shields.io/badge/MYSQL-Database-4479A1?style=for-the-badge&logo=mysql"/>
+
+</div>
+
+### 📝 Full-stack quiz management platform
+
+### ✨ Features
+
+- 👨‍🎓 Student Management
+- 📝 Quiz Management
+- ❓ Question Management
+- 📊 Result Management
+- 🔐 Authentication
+- 🔗 REST API
+- 🗄️ MySQL Database
+
+### 🛠️ Stack
+
+`React.js` `Spring Boot` `Java` `REST API` `MySQL`
+
+---
+
+## ⚡ EV Charging System
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,mysql" />
+
+</div>
+
+### 🔋 EV charging management application
+
+Designed to manage EV charging-related information,
+users and charging station data.
+
+### Core Areas
+
+```text
+👤 User Management
+        ↓
+⚡ Charging Stations
+        ↓
+🔋 Charging Information
+        ↓
+📊 Data Management
+        ↓
+🗄️ MySQL
