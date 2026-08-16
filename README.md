@@ -1,6 +1,4 @@
 
-
-```markdown
 # 🧑‍💻 Developer Profile
 
 <div align="center">
@@ -116,9 +114,9 @@
 
 ### 🎯 Backend
 
-`Java`  
-`Spring Boot`  
-`REST API`
+Java
+Spring Boot
+REST API
 
 </td>
 
@@ -126,9 +124,9 @@
 
 ### 🎨 Frontend
 
-`React.js`  
-`JavaScript`  
-`HTML / CSS`
+React.js
+JavaScript 
+HTML / CSS
 
 </td>
 
@@ -136,9 +134,9 @@
 
 ### ☁️ Deployment
 
-`Git`  
-`Docker`  
-`Cloud`
+Git
+Docker
+Cloud
 
 </td>
 
