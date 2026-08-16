@@ -1,83 +1,149 @@
+
+இந்த முழு section-ஐ remove பண்ணிட்டு இதை replace பண்ணு:
+
+```markdown
+# 🧑‍💻 Developer Profile
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,50:0f172a,100:06b6d4&text=PRAVINKUMAR%20S&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=JAVA%20%7C%20SPRING%20BOOT%20%7C%20REACT%20%7C%20FULL%20STACK%20DEVELOPER&descAlignY=60&descSize=17&animation=twinkling"/>
+<table>
+<tr>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=850&lines=Hi+%F0%9F%91%8B+I'm+Pravinkumar+S;Java+Web+Developer+%E2%98%95;Spring+Boot+Developer+%F0%9F%8C%B1;React.js+Developer+%E2%9A%9B%EF%B8%8F;Full+Stack+Web+Developer+%F0%9F%9A%80;Building+Real+World+Applications+%F0%9F%94%A5"/>
+<td width="50%" valign="top">
 
-<br>
+### ☕ Backend Engineer
 
-<img src="https://komarev.com/ghpvc/?username=Pravinjdjd&label=PROFILE+VIEWS&color=00F7FF&style=for-the-badge"/>
+<img src="https://skillicons.dev/icons?i=java,spring" />
 
-<img src="https://img.shields.io/github/followers/Pravinjdjd?label=FOLLOWERS&style=for-the-badge&color=0ea5e9"/>
+<br><br>
 
-<img src="https://img.shields.io/github/stars/Pravinjdjd?label=STARS&style=for-the-badge&color=06b6d4"/>
+**Java**
+
+- OOP
+- Collections
+- Exception Handling
+- JDBC
+- JSP
+- Servlets
+- REST APIs
+- CRUD Operations
+
+</td>
+
+<td width="50%" valign="top">
+
+### ⚛️ Frontend Developer
+
+<img src="https://skillicons.dev/icons?i=react,js,html,css" />
+
+<br><br>
+
+**Modern Web Development**
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Responsive UI
+- API Integration
+- Component Based UI
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+### 🗄️ Database Developer
+
+<img src="https://skillicons.dev/icons?i=mysql" />
+
+<br><br>
+
+**Database & Data**
+
+- MySQL
+- SQL
+- Database Design
+- Joins
+- Relationships
+- CRUD Queries
+- JDBC Connectivity
+- Transactions
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🛠️ Developer Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,eclipse,idea,vscode" />
+
+<br><br>
+
+**Tools I Use**
+
+- Git & GitHub
+- Docker
+- Postman
+- Eclipse
+- IntelliJ IDEA
+- VS Code
+
+</td>
+
+</tr>
+
+</table>
 
 </div>
 
 ---
 
-# 👨‍💻 About Me
+## 🚀 My Current Focus
 
-<img align="right" width="380" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+<div align="center">
 
-### Hey! I'm Pravinkumar S 👋
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2200&pause=700&color=00F7FF&center=true&vCenter=true&width=800&lines=Building+Real-World+Full-Stack+Applications;Improving+Spring+Boot+Backend+Skills;Creating+Modern+React+Interfaces;Designing+Scalable+MySQL+Databases;Learning+Docker+%26+Cloud+Deployment;Exploring+AI+Powered+Development"/>
 
-I'm a **Java Web Developer & Full-Stack Developer** passionate about building modern, responsive and real-world web applications.
+<br><br>
 
-- 🔭 Currently building **Full-Stack Web Applications**
-- 🌱 Learning **Advanced Java, Spring Boot & React**
-- ☕ Strong interest in **Java Backend Development**
-- ⚛️ Building interactive interfaces using **React.js**
-- 🗄️ Working with **MySQL & Database Design**
-- 🚀 Exploring **Docker & Cloud Deployment**
-- 🤖 Interested in **AI integration into development workflows**
-- 💡 Love solving programming problems
-- 🎯 Goal: Become a professional **Full-Stack Software Developer**
+<table>
+<tr>
 
-<br clear="right"/>
+<td align="center">
 
----
+### 🎯 Backend
 
-# 🧑‍💻 Developer Profile
+`Java`  
+`Spring Boot`  
+`REST API`
 
-```java
-public class Pravinkumar {
+</td>
 
-    String name = "Pravinkumar S";
+<td align="center">
 
-    String role = "Java Web Developer";
+### 🎨 Frontend
 
-    String[] backend = {
-        "Java",
-        "Spring Boot",
-        "JSP",
-        "Servlets",
-        "JDBC",
-        "REST API"
-    };
+`React.js`  
+`JavaScript`  
+`HTML / CSS`
 
-    String[] frontend = {
-        "React.js",
-        "JavaScript",
-        "HTML5",
-        "CSS3"
-    };
+</td>
 
-    String database = "MySQL";
+<td align="center">
 
-    String[] tools = {
-        "Git",
-        "GitHub",
-        "Docker",
-        "Postman",
-        "Eclipse",
-        "IntelliJ IDEA",
-        "VS Code"
-    };
+### ☁️ Deployment
 
-    String currentFocus =
-        "Building scalable Full-Stack applications";
+`Git`  
+`Docker`  
+`Cloud`
 
-    boolean learningEveryday = true;
-    boolean coffeePowered = true;
-}
+</td>
+
+</tr>
+</table>
+
+</div>
