@@ -194,74 +194,23 @@ managing carts and placing food orders.
 
 `React.js` `Spring Boot` `Java` `REST API` `MySQL`
 
----
-
-
-### 💻 LeetCode section-க்கு இதை use பண்ணு
-
-`YOUR_LEETCODE_USERNAME`-ஐ உன் actual LeetCode username-ஆ மாற்றணும்.
-
 # 💻 LeetCode
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Karma&ext=heatmap" />
+<a href="https://leetcode.com/u/Pravinkumar19/">
+
+<img src="https://leetcard.jacoblin.cool/Pravinkumar19?theme=dark&font=Baloo_2&ext=heatmap" />
+
+</a>
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Problem%20Solving-LeetCode-orange?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/LeetCode-Pravinkumar19-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 
-</div>
+<br><br>
 
-<br>
-
-<div align="center">
-
-<table>
-<tr>
-
-<td align="center" width="25%">
-
-### 🟢 Easy
-
-**View on LeetCode**
-
-</td>
-
-<td align="center" width="25%">
-
-### 🟡 Medium
-
-**View on LeetCode**
-
-</td>
-
-<td align="center" width="25%">
-
-### 🔴 Hard
-
-**View on LeetCode**
-
-</td>
-
-<td align="center" width="25%">
-
-### 🏆 Contest
-
-**Rating & Ranking**
-
-</td>
-
-</tr>
-</table>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<a href="https://leetcode.com/YOUR_LEETCODE_USERNAME/">
+<a href="https://leetcode.com/u/Pravinkumar19/">
 
 <img src="https://img.shields.io/badge/VIEW%20MY%20LEETCODE%20PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 
