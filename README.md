@@ -196,28 +196,75 @@ managing carts and placing food orders.
 
 ---
 
-## ⚡ EV Charging System
+
+### 💻 LeetCode section-க்கு இதை use பண்ணு
+
+`YOUR_LEETCODE_USERNAME`-ஐ உன் actual LeetCode username-ஆ மாற்றணும்.
+
+# 💻 LeetCode
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,mysql" />
+<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Karma&ext=heatmap" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Problem%20Solving-LeetCode-orange?style=for-the-badge&logo=leetcode&logoColor=white"/>
 
 </div>
 
-### 🔋 EV charging management application
+<br>
 
-Designed to manage EV charging-related information,
-users and charging station data.
+<div align="center">
 
-### Core Areas
+<table>
+<tr>
 
-```text
-👤 User Management
-        ↓
-⚡ Charging Stations
-        ↓
-🔋 Charging Information
-        ↓
-📊 Data Management
-        ↓
-🗄️ MySQL
+<td align="center" width="25%">
+
+### 🟢 Easy
+
+**View on LeetCode**
+
+</td>
+
+<td align="center" width="25%">
+
+### 🟡 Medium
+
+**View on LeetCode**
+
+</td>
+
+<td align="center" width="25%">
+
+### 🔴 Hard
+
+**View on LeetCode**
+
+</td>
+
+<td align="center" width="25%">
+
+### 🏆 Contest
+
+**Rating & Ranking**
+
+</td>
+
+</tr>
+</table>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<a href="https://leetcode.com/YOUR_LEETCODE_USERNAME/">
+
+<img src="https://img.shields.io/badge/VIEW%20MY%20LEETCODE%20PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+
+</a>
+
+</div>
