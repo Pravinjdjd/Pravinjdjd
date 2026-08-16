@@ -1,5 +1,4 @@
 
-இந்த முழு section-ஐ remove பண்ணிட்டு இதை replace பண்ணு:
 
 ```markdown
 # 🧑‍💻 Developer Profile
